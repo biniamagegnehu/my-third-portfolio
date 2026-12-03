@@ -1,0 +1,302 @@
+.about {
+    background-image: url("website background bini.jpg");
+}
+.about-hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(
+        135deg,
+        #071426,
+        #102d4c
+    );
+}
+
+.about-heading h4 {
+    color: #078cff;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-heading h1 {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.about-heading h1 span {
+    color: #078cff;
+}
+
+.about-heading p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+
+/* PERSONAL INTRODUCTION */
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    padding: 80px 10%;
+}
+
+.about-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #078cff;
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2,
+.education h2,
+.mission-vision h2,
+.interests h2 {
+    color: white;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.about-text h2 {
+    text-align: left;
+}
+
+.about-text h2 span,
+.education h2 span,
+.mission-vision h2 span,
+.interests h2 span {
+    color: #078cff;
+}
+
+.about-text h3 {
+    color: #078cff;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #efa8de;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 22px;
+    background: #078cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #0066cc;
+    transform: translateY(-3px);
+}
+
+
+/* EDUCATION */
+
+.education {
+    padding: 70px 10%;
+    background: #0b192b;
+}
+
+.education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    background: #10243a;
+    border: 1px solid #1e4267;
+    border-radius: 12px;
+}
+
+.education-icon {
+    font-size: 35px;
+    color: #078cff;
+}
+
+.education-card h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.education-card h4 {
+    color: #078cff;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-vision {
+    padding: 80px 10%;
+}
+
+.mv-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mv-card {
+    background: #10243a;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #1e4267;
+    transition: 0.3s;
+}
+
+.mv-card:hover {
+    transform: translateY(-7px);
+    border-color: #078cff;
+}
+
+.mv-card i {
+    font-size: 35px;
+    color: #078cff;
+}
+
+.mv-card h3 {
+    color: white;
+    margin: 20px 0;
+}
+
+.mv-card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+
+/* TECHNOLOGY INTERESTS */
+
+.interests {
+    padding: 80px 10%;
+    background: #0b192b;
+}
+
+.interest-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    background: #10243a;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 12px;
+    border: 1px solid #1e4267;
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    border-color: #078cff;
+}
+
+.interest-card i {
+    color: #078cff;
+    font-size: 35px;
+}
+
+.interest-card h3 {
+    color: white;
+    font-size: 17px;
+    margin: 18px 0 12px;
+}
+
+.interest-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+
+.about-footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #050d19;
+}
+
+.about-footer h2 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.about-footer h2 span {
+    color: #078cff;
+}
+
+.about-footer p {
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .about-container {
+        flex-direction: column;
+        padding: 50px 7%;
+    }
+
+    .about-text {
+        max-width: 100%;
+    }
+
+    .interest-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-heading h1 {
+        font-size: 34px;
+    }
+
+.about-image img {
+        width: 240px;
+        height: 280px;
+    }
+
+    .mv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-container {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card {
+        flex-direction: column;
+    }
+
+}

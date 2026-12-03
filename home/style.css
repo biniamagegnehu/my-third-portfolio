@@ -1,0 +1,108 @@
+/* HOME HERO SECTION */
+.home {
+    background-color: green;
+}
+.content {
+    width: 60%;
+    padding: 50px 20px;
+    color:black;
+}
+
+.welcome {
+    color: #078cff;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.content h1 {
+    font-size: 42px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.content h1 span {
+    color: #078cff;
+}
+
+.intro {
+    color: #0a6bfc;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+/* SKILLS */
+
+.skills {
+    margin-top: 30px;
+}
+
+.skills h3 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.skills span {
+    display: inline-block;
+    background: rgba(7, 140, 255, 0.12);
+    color: #60b5ff;
+    border: 1px solid #078cff;
+    padding: 9px 14px;
+    border-radius: 6px;
+    margin: 5px;
+    font-size: 13px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons a {
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #078cff;
+    color: rgb(252, 12, 12);
+    border: 1px solid black;
+}
+
+.btn-secondary {
+    border: 1px solid black;
+    color: rgb(18, 18, 240);
+    background-color: orange;
+}
+
+.hero-buttons a:hover {
+    transform: translateY(-4px);
+    opacity: 0.85;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .content {
+        width: 100%;
+        padding: 35px 15px;
+    }
+
+    .content h1 {
+        font-size: 30px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+}
