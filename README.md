@@ -41,5 +41,5 @@ my-third-portfolio/
 Software Engineering Student | Full-Stack Developer
 
 - GitHub: https://github.com/biniamagegnehu
-- Portfolio: https://biniamagegnehu.github.io/my-third-portfolio/
+- Portfolio: https://biniamagegnehu.github.io/javascript-calculator
 - YouTube: https://www.youtube.com/@binetacode
