@@ -1,45 +1,45 @@
-# Personal Portfolio Website
+# My Third Portfolio
 
-A responsive personal portfolio website built using HTML and CSS.
+## Overview
 
-## About the Project
-
-This project showcases my personal portfolio, including my introduction, services, and contact information.
+My Third Portfolio is a personal website built with HTML5 and CSS3. It represents my frontend development practice and provides a place to present my profile and selected work.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
 
-## Project Features
-
-- Home page
-- About page
-- Services page
-- Contact page
-- Social media links
-
 ## Project Structure
 
 ```text
-personal-portfolio/
+my-third-portfolio/
 ├── index.html
-├── home.html
-├── about.html
-├── service.html
-├── contact.html
 ├── style.css
-├── home/
-├── about/
-├── service/
-├── contact/
-└── images/
+└── screenshots/
+    └── third-portfolio-homepage.png
 ```
 
-## Author
+*Adjust the filenames above to match your actual project files.*
 
-Biniam Agegnehu
+## How to View
 
-## License
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
-This project is available for learning and portfolio demonstration.
+## Learning Objectives
+
+- Practice writing semantic HTML.
+- Improve CSS styling skills.
+- Develop personal portfolio layouts.
+- Practice organizing frontend project files.
+
+## Developer
+
+**Biniam Agegnehu**
+
+Software Engineering Student | Full-Stack Developer
+
+- GitHub: https://github.com/biniamagegnehu
+- Portfolio: https://biniamagegnehu.github.io/my-portfolio/
+- YouTube: https://www.youtube.com/@binetacode
